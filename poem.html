@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Poem for You ❤️</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #ffe6f0 0%, #ffcceb 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .poem-card {
+            background: white;
+            padding: 50px;
+            border-radius: 20px;
+            max-width: 600px;
+            box-shadow: 0 10px 40px rgba(255, 77, 136, 0.3);
+            text-align: center;
+            animation: fadeIn 1s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            color: #ff4d88;
+            font-size: 32px;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .poem {
+            font-size: 18px;
+            line-height: 2;
+            color: #333;
+            margin: 30px 0;
+            font-style: italic;
+        }
+
+        .poem p {
+            margin: 15px 0;
+        }
+
+        .signature {
+            margin-top: 40px;
+            font-size: 16px;
+            color: #ff4d88;
+            font-weight: bold;
+        }
+
+        .heart {
+            display: inline-block;
+            animation: heartbeat 1.5s infinite;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+    </style>
+</head>
+<body>
+    <div class="poem-card">
+        <h1>A Poem for You <span class="heart">❤️</span></h1>
+        
+        <div class="poem">
+            <p>In a world of endless faces,</p>
+            <p>You shine brighter than the stars,</p>
+            <p>Your smile melts away my worries,</p>
+            <p>And heals all of my scars.</p>
+            
+            <p>Every moment spent beside you,</p>
+            <p>Feels like a dream come true,</p>
+            <p>You're the reason I believe in love,</p>
+            <p>And everything I want to pursue.</p>
+            
+            <p>Your kindness knows no limits,</p>
+            <p>Your heart so pure and strong,</p>
+            <p>Being with you is where I belong,</p>
+            <p>In your arms is where I'm home.</p>
+            
+            <p>So here's my heart upon a page,</p>
+            <p>Forever yours, come what may,</p>
+            <p>You're my greatest love story,</p>
+            <p>Today and every single day.</p>
+        </div>
+
+        <div class="signature">
+            With all my love 💕
+        </div>
+    </div>
+</body>
+</html>
